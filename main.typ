@@ -7,7 +7,30 @@
 
 = Event Overview
 
-According to _Reuters_ #cite(<ReutersNov12>), 
+According to _Reuters_ #cite(<ReutersNov12>), An Israeli airstrike on southern Gaza's main hospital overnight killed at least six Palestinians including a surgeon and a teenage boy, medics said, the latest Israeli attack to undermine a year-old ceasefire in the war-shattered territory.
+
+The strike hits a building containing surgery wards at Nassar Hospital in Khan Younis. Medics and witnesses saw two missiles exploaded on the roof of the hospital, causing huge destruction. 
+
+#figure(
+  image(
+    "assets/un_hospital_rune.jpg"
+  ),
+  caption: [
+    The destroyed building of the hospital #cite(<UNNov12>)
+  ]
+)
+
+Since the start of the Gaza war, Israel's military has struck the Nasser Hospital complex at least seven times, hospital officials say.
+
+"Gaza's health facilities are lifelines for its people. They must be protected. They must never be militarized or attacked," said World Health Organization chief Tedros Adhanom Ghebreyesus in a statement, condemning the attacks of Israeli military to health facilities in Palestin. 
+
+The hospital was built in August 2025, under the protection of Internation Law, attacks on this hospital is considered breaches on law. 
+
+= Reaction of Israel Officials
+
+In a statement on the hospital strike, Israel's military claimed that it targeted a person named Muhammad Abu Ismail, describing him as "the commander of Hamas' Khan Younis Brigade". The military said he and other militants "were hiding inside the Nasser Hospital".
+
+The military accused the militants of "turning the Nasser Hospital compound into a headquarters and operating from there".
 
 = Current Situation of Gaza
 
@@ -36,7 +59,7 @@ According to _Al Jazeera_#cite(<aljazeeraNov27>), Israel violated the Ceasefire 
           "assets/middle-east.png",
           width: 5%
         )
-      #text(17pt)[
+      #text(20pt)[
         *Middle East Observation*
       ]
     ]
@@ -50,9 +73,12 @@ According to _Al Jazeera_#cite(<aljazeeraNov27>), Israel violated the Ceasefire 
   #line(length: 100%)
 
   // Content
-  #columns(
-    2, 
-    text(12pt, main_content)
+  #box(
+    columns(
+      2, 
+      text(14pt, main_content),
+    ),
+    height: 750pt
   )
   #line(length: 100%)
 
